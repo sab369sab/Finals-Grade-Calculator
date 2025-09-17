@@ -1,0 +1,96 @@
+header{
+text-align: center;
+font-size: 150%;
+background-color: #C38154 ;
+color: #633428 ;
+margin: -1.65%;
+height: 15%;
+}
+
+body{
+    background: linear-gradient(#FFC26F,#F9E0BB);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+input{
+    margin-left: 15%;
+    width: 200px;
+    height: 26px;
+    border-radius: 12px;
+}
+label{
+    margin-left: 3%;
+    font-size: 140%;
+}
+#ther{
+    margin-left: 15%;
+}
+#phy2{
+    margin-left: 19%;
+}
+#math2{
+    margin-left: 16.5%;
+}
+#mst2{
+    margin-left: 7%;
+}
+#fr2{
+    margin-left: 9.8%;
+}
+#ang2{
+    margin-left: 10.5%;
+}
+#tpch2{
+    margin-left: 18.9%;
+}
+#tpphy2{
+    margin-left: 18.3%;
+}
+#info2{
+    margin-left: 18.5%;
+}
+#meth2{
+    margin-left: 9.7%;
+}
+button{
+    width: 160px;
+    height: 40px;
+    font-size: 120%;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+footer{
+    background-image: url("img/4chan_space_real.jpg");
+    color: antiquewhite;
+    height: 35px;
+    margin-top: 5%;
+    margin-bottom: -1.65%;
+    margin-left: -1%;
+    margin-right: -1%;
+    padding-top: 0.01%;
+}
+
+nav{
+    background-color: #633428;   /* dark background */
+    padding: 10px;
+    text-align: center;       /* center the links */
+  }
+
+  nav a{
+    color: white;             /* text color */
+    text-decoration: none;    /* remove underline */
+    margin: 0 15px;           /* space between links */
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    transition: color 0.3s;   /* smooth hover effect */
+  }
+
+  nav a:hover{
+    color: #ff9800;           /* change color on hover */
+  }
+  #title1{
+    color: #461e14;
+    text-decoration:wavy;
+}
